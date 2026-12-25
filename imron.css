@@ -1,0 +1,43 @@
+.gry{
+width: 170px;
+height: 190px;
+}
+.grx{
+width: 170px;
+height: 190px;
+}
+.grt{
+width: 143px;
+height: 190px;    
+}
+.gr{
+  color: red;  
+}
+.gx{
+    color: red;
+}
+.gy{
+    color: red;
+}
+.gh{
+    color: red;
+}
+.xxx{
+    display: flex;
+    gap: 89px;
+}
+.ge{
+   margin-left: 350px;
+   color: white;
+}
+body{
+    background-color: grey;
+}
+.go{
+    width: 190px;
+}
+.qq{
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 111px;
+}
